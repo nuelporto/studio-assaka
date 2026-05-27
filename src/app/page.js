@@ -88,7 +88,7 @@ export default function Home() {
         <div className="absolute inset-0 bg-slate-900/60 z-10"></div>
         
         {/* Pastikan kamu punya file hero-bg.jpg di folder public */}
-        <div className="absolute inset-0 z-0 bg-[url('/hero-bg.jpg')] bg-cover bg-center"></div>
+        <div className="absolute inset-0 z-0 bg-[url('/hero-bg.png')] bg-cover bg-center"></div>
         
         <div className="reveal relative z-20 max-w-4xl mx-auto mt-16 transition-all duration-1000 ease-out opacity-0 translate-y-12">
           <h1 className="text-4xl md:text-6xl font-bold text-white tracking-tight leading-tight mb-6">
